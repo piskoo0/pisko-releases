@@ -1,54 +1,29 @@
-# PISKO Supply Chain
+# PISKO Supply Chain & Industrial Engineering
 
-**Supply Chain Management · Logistics · Lean Six Sigma**
+**Téléchargements officiels Windows x64 · Official Windows x64 downloads**
 
-## About PISKO
+[Dernière version stable / Latest stable](https://github.com/piskoo0/pisko-releases/releases/latest) · [Historique / All versions](https://github.com/piskoo0/pisko-releases/releases) · [Code et contributions / Source and contributions](https://github.com/piskoo0/pisko)
 
-PISKO Supply Chain is a desktop application designed
-to simplify logistics management, operational analysis,
-and continuous improvement.
+PISKO est un atelier d’analyse logistique hors ligne. Il permet de comparer des stocks, d’étudier la qualité des processus et de préparer des rapports à partir de données locales.
 
-Developed by Younes El Kharroubi, a Supply Chain
-Management student at ESITH, Morocco.
+## Installer PISKO
 
-## Key Features
+| Format | Usage | Version stable 1.2.0 |
+| --- | --- | --- |
+| EXE | Installation guidée | [Télécharger le programme](https://github.com/piskoo0/pisko-releases/releases/download/v1.2.0/PISKO.Supply.Chain_1.2.0_x64-setup.exe) |
+| MSI | Installation Windows Installer | [Télécharger le MSI](https://github.com/piskoo0/pisko-releases/releases/download/v1.2.0/PISKO.Supply.Chain_1.2.0_x64_en-US.msi) |
 
-- Inventory Management and ABC/XYZ Analysis
-- Fleet and Transportation Management
-- 3D Cargo Loading and Packing
-- Lean Management and Six Sigma Tools
-- Quality Management and Statistical Process Control
-- SWOT Analysis and Benchmarking
-- Operational Audits and Performance Indicators
-- Excel and CSV Import
-- PDF and Excel Reports
-- Local Database and Automatic Updates
+Choisissez un seul installateur. Sauvegardez vos données avant toute mise à niveau. Les fichiers .sig servent au mécanisme de mise à jour Tauri. Les archives de code source générées par GitHub sur ce dépôt ne contiennent pas l’application portable.
 
-## Technology
+## Install PISKO
 
-- Rust
-- Tauri 2
-- React & TypeScript
-- SQLite
+PISKO is an offline logistics analysis toolkit for inventory, process quality and reporting. Choose the guided EXE installer or the MSI package above. Back up your data before upgrading. Tauri uses the .sig files to verify updates. GitHub-generated source archives in this repository are not portable builds.
 
-## Download
+## Canaux / Channels
 
-Download the latest available version:
+- **Stable** — [1.2.0](https://github.com/piskoo0/pisko-releases/releases/tag/v1.2.0). Les mises à jour automatiques restent sur ce canal. Automatic updates stay on this channel.
+- **RC3** — [Windows x64 et Portable USB / Windows x64 and portable](https://github.com/piskoo0/pisko-releases/releases/tag/v1.0.1-rc.3). Cette branche est distincte de la stable. Utilisez un environnement isolé avec des données fictives. This preview is separate from stable. Test only in an isolated environment with synthetic data.
 
-[Download PISKO Supply Chain](https://github.com/piskoo0/pisko-releases/releases/latest)
+[Signaler un problème / Report an issue](https://github.com/piskoo0/pisko/issues) · [Contribuer / Contribute](https://github.com/piskoo0/pisko/blob/main/CONTRIBUTING.md) · [Sécurité / Security](https://github.com/piskoo0/pisko/blob/main/SECURITY.md)
 
-## Development
-
-PISKO is under active development, with a focus on
-performance, reliability, usability, and data integrity.
-
-## Feedback & Support
-
-[Report a bug or suggest a feature](https://github.com/piskoo0/pisko-releases/issues)
-
-## Author
-
-Younes El Kharroubi
-Supply Chain Management — ESITH, Morocco
-
-© 2026 PISKO Supply Chain. All rights reserved.
+PISKO · Younes El Kharroubi. Consultez les licences propres à chaque version. See the licensing terms for each release.
