@@ -8,10 +8,13 @@ PISKO est un atelier d’analyse logistique hors ligne. Il permet de comparer de
 
 ## Installer PISKO
 
-| Format | Usage | Version stable 1.2.0 |
+| Format | Usage | Version stable 1.3.0 |
 | --- | --- | --- |
-| EXE | Installation guidée | [Télécharger le programme](https://github.com/piskoo0/pisko-releases/releases/download/v1.2.0/PISKO.Supply.Chain_1.2.0_x64-setup.exe) |
-| MSI | Installation Windows Installer | [Télécharger le MSI](https://github.com/piskoo0/pisko-releases/releases/download/v1.2.0/PISKO.Supply.Chain_1.2.0_x64_en-US.msi) |
+| EXE | Installation guidée | [Télécharger le programme](https://github.com/piskoo0/pisko-releases/releases/download/v1.3.0/PISKO.Supply.Chain_1.3.0_x64-setup.exe) |
+| MSI | Installation Windows Installer | [Télécharger le MSI](https://github.com/piskoo0/pisko-releases/releases/download/v1.3.0/PISKO.Supply.Chain_1.3.0_x64_en-US.msi) |
+| Portable USB | Extraire le ZIP complet / Extract the entire ZIP | [ZIP x64](https://github.com/piskoo0/pisko-releases/releases/download/v1.3.0/PISKO-1.3.0-Portable-x64.zip) |
+
+[SHA-256](https://github.com/piskoo0/pisko-releases/releases/download/v1.3.0/SHA256SUMS.txt) · [Recovery / Récupération](https://github.com/piskoo0/pisko/blob/v1.3.0/RECOVERY.md)
 
 Choisissez un seul installateur. Sauvegardez vos données avant toute mise à niveau. Les fichiers .sig servent au mécanisme de mise à jour Tauri. Les archives de code source générées par GitHub sur ce dépôt ne contiennent pas l’application portable.
 
@@ -21,7 +24,7 @@ PISKO is an offline logistics analysis toolkit for inventory, process quality an
 
 ## Canaux / Channels
 
-- **Stable** — [1.2.0](https://github.com/piskoo0/pisko-releases/releases/tag/v1.2.0). Les mises à jour automatiques restent sur ce canal. Automatic updates stay on this channel.
+- **Stable** — [1.3.0](https://github.com/piskoo0/pisko-releases/releases/tag/v1.3.0). Les mises à jour automatiques restent sur ce canal. Automatic updates stay on this channel.
 - **RC3** — [Windows x64 et Portable USB / Windows x64 and portable](https://github.com/piskoo0/pisko-releases/releases/tag/v1.0.1-rc.3). Cette branche est distincte de la stable. Utilisez un environnement isolé avec des données fictives. This preview is separate from stable. Test only in an isolated environment with synthetic data.
 
 [Signaler un problème / Report an issue](https://github.com/piskoo0/pisko/issues) · [Contribuer / Contribute](https://github.com/piskoo0/pisko/blob/main/CONTRIBUTING.md) · [Sécurité / Security](https://github.com/piskoo0/pisko/blob/main/SECURITY.md)
